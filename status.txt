@@ -1,0 +1,23 @@
+00:14:01 base gc: 452 MB, 86059 MB free
+00:14:05 budget (GITHUB_TOKEN, limit 5000): core 4532, graphql 5000, queue 0, busy ?/54
+00:14:05 review disk: 86059 MB free, checkout budget 55
+00:14:06 pending: previous rejection reasons unavailable
+00:14:20 budget (GITHUB_TOKEN, limit 5000): core 4510, graphql 4999, queue 0, busy 0/54
+00:14:20 review disk: 86059 MB free, checkout budget 55
+00:14:20 budget pace: 88 calls/min, 20 min to reset, slots allowed 16
+00:14:35 budget (GITHUB_TOKEN, limit 5000): core 4462, graphql 4999, queue 947, busy 0/54
+00:14:35 review disk: 85118 MB free, checkout budget 55
+00:14:35 budget pace: 122 calls/min, 20 min to reset, slots allowed 16
+00:14:37 merger: prepared sparse checkout for slot 1
+00:14:41 merger: prepared sparse checkout for slot 2
+00:14:46 merger: prepared sparse checkout for slot 3
+00:14:50 budget (GITHUB_TOKEN, limit 5000): core 4413, graphql 4999, queue 947, busy 3/54
+00:14:50 review disk: 82038 MB free, checkout budget 55
+00:14:50 budget pace: 146 calls/min, 19 min to reset, slots allowed 16
+00:14:51 merger: prepared sparse checkout for slot 4
+credit retries: 5 attempted, 0 acknowledged, 0/5 batched inputs in this group
+00:14:55 credit retry pass: 527 waiting, 5 attempted: no_answer=5
+00:14:57 merger: prepared sparse checkout for slot 5
+00:15:06 budget (GITHUB_TOKEN, limit 5000): core 4276, graphql 4999, queue 947, busy 5/54
+00:15:06 review disk: 78752 MB free, checkout budget 55
+00:15:06 budget pace: 280 calls/min, 19 min to reset, slots allowed 11
